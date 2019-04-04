@@ -59,3 +59,228 @@ take_a_break
 is_tree_present
   *WIP*
 
+
+Building/Deleting Trees
+====
+
+set_range
+  *WIP*
+
+set_eff_stack
+  *WIP*
+
+set_boad
+  *WIP*
+
+set_bet_sizes (非推奨)
+  *WIP*
+
+set_pot
+  *WIP*
+
+set_donk_bet（非推奨）
+  *WIP*
+
+set_accuracy
+  *WIP*
+
+build_tree
+  *WIP*
+
+build_tree_old（非推奨）
+  *WIP*
+
+rebuild_tree（非推奨）
+  *WIP*
+
+load_tree filename
+  ツリーファイル（.cfr）のファイル名を引数として渡す。ツリーを読み込む。
+
+dump_tree
+  *WIP*
+
+free_tree
+  *WIP*
+
+add_line
+  *WIP*
+
+remove_line
+  *WIP*
+
+cut_line
+  *WIP*
+
+force_line
+  *WIP*
+
+Preflop Tree Building
+====
+
+build_preflop_tree
+  *WIP*
+
+add_preflop_line
+  *WIP*
+
+clear_preflop_lines
+  *WIP*
+
+remove_preflop_line
+  *WIP*
+
+add_to_subset
+  *WIP*
+
+reset_subset
+  *WIP*
+
+show_subset
+  *WIP*
+
+add_schematic_tree
+  *WIP*
+
+add_all_flops
+  *WIP*
+
+Traversing The Tree
+====
+show_node nodeID
+  ノードの詳細を出力する。 *WIP*
+
+show_children nodeID
+  子ノードの一覧を出力する。 *WIP*
+
+show_range OOP | IP [nodeID]
+  ノードIDを指定した場合、そのノードのレンジを各ハンド毎に0から1の間の数字のリストとして出力する。総和は当該ノードにおけるレンジのコンボ数に相当する。ノードIDを指定しなかった場合、単に設定したプリフロップのレンジを出力する。 *TBC*
+
+show_strategy
+  *WIP*
+
+show_strategy_pp
+  *WIP*
+
+calc_ev
+  *WIP*
+
+calc_ev_line
+  *WIP*
+
+calc_ev_pp
+  *WIP*
+
+calc_results
+  *WIP*
+
+calc_global_freq
+  *WIP*
+
+calc_line_freq nodeID
+  当該ノードで指定したラインに到達する頻度を出力する。全てのターンやリバーカードの組あわせで起こる頻度を出力し、親ノードの値で割った値はPioViewerのBrowserタブ右側に表示されるFrequency across runoutsと等しくなる。
+
+Other Features
+====
+calc_eq
+  *WIP*
+
+calc_eq_pp
+  *WIP*
+
+calc_eq_node
+  *WIP*
+
+calc_eq_preflop
+  *WIP*
+
+show_all_freqs
+  *WIP*
+
+stdoutredi
+  *WIP*
+
+stdoutredi_append
+  *WIP*
+
+stdoutback
+  *WIP*
+
+estimate_tree（非推奨）
+  *WIP*
+
+estimate_schematic_tree
+  *WIP*
+
+wait_for_solver
+  *WIP*
+
+show_memory
+  *WIP*
+
+needed_memory
+  *WIP*
+
+ignore_mem_check
+  *WIP*
+
+skip_if_done
+  *WIP*
+
+LABEL:
+  *WIP*
+
+Tree Operations
+====
+forget
+  *WIP*
+
+clear_cache
+  *WIP*
+
+rebuild_forgotten_streets
+  *WIP*
+
+solve_partial
+  *WIP*
+
+explo_partial
+  *WIP*
+
+lock_node
+  *WIP*
+
+unlock_node
+  *WIP*
+
+combo_lock_node
+  *WIP*
+
+set_strategy
+  *WIP*
+
+normalize_tree
+  *WIP*
+
+set_mes
+  *WIP*
+
+solve_all_splits
+  *WIP*
+
+node_count
+  *WIP*
+
+show_effective_stack
+  *WIP*
+
+round_up_to
+  *WIP*
+
+Ranges & Evals
+====
+show_category_names
+  *WIP*
+
+show_categories
+  *WIP*
+
