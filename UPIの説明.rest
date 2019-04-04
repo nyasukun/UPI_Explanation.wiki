@@ -1,0 +1,59 @@
+参照先: .. _UPI: https://cdn.shopify.com/s/files/1/0769/9693/files/UPI19-documentation.pdf?9664768544248083387
+
+General
+====
+
+is_ready
+  生きてるか確認
+
+go
+  *WIP*
+
+stop
+  *WIP*
+
+show_hand_order
+  表示されるハンドのリスト。rangeコマンド等で出力される値の順序。*TBC*
+
+show_preflop_order
+  *WIP*
+
+solver_time
+  *WIP*
+
+exit
+  終了する
+
+show_setting
+  *WIP*
+
+show_tree_params
+  *WIP*
+
+load_script
+  *WIP*
+
+bench
+  約2.7GBのツリーを作って6イテレーションにかかる時間を出力
+
+set_threads
+  *WIP*
+
+set_info_freq
+  *WIP*
+
+set_recalc_accuracy
+  *WIP*
+
+set_adjust_strat
+  *WIP*
+
+set_isomorphism
+  *WIP*
+
+take_a_break
+  *WIP*
+
+is_tree_present
+  *WIP*
+
