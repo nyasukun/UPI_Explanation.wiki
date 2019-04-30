@@ -164,7 +164,7 @@ show_strategy
 show_strategy_pp
   *WIP*
 
-calc_ev position nodeID
+calc_ev OOP | IP nodeID
   指定したノードの当該ポジションにおけるハンドEVのリスト（hand_order順）とマッチアップ数のリストを出力する（2行）。マッチアップ数とは、カードリムーバブルを考慮した相手レンジとのマッチアップ数（例: IP range [AA], OOP range [KK]でボードにAKがないとき、6 x 6で36が表示される。）
 
 calc_ev_line
@@ -190,7 +190,7 @@ calc_eq
 calc_eq_pp
   *WIP*
 
-calc_eq_node position nodeID
+calc_eq_node OOP | IP nodeID
   指定したノードの当該ポジションにおけるハンドEQのリスト（hand_order順）、マッチアップ数のリストと全体レンジのEQを出力する（3行）。マッチアップの説明はcalc_evの項目を参照のこと。
 
 calc_eq_preflop
